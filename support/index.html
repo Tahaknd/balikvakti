@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Balık Vakti · Destek</title>
+<meta name="description" content="Balık Vakti destek: sık sorulanlar ve iletişim.">
+<style>
+  /* Almanak: chart paper, ink, one buoy-orange accent. System fonts only: no requests to font servers. */
+  :root {
+    --paper: #ECE6D8; --ink: #13201F; --muted: #4A5658; --rule: rgba(19,32,31,.16); --buoy: #C4461F;
+    --serif: ui-serif, "New York", Georgia, "Times New Roman", serif;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    --sans: -apple-system, system-ui, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --paper: #0C1B1F; --ink: #EDE7DA; --muted: #93A5A3; --rule: rgba(237,231,218,.14); --buoy: #F26A3D; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 var(--sans); }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 24px 72px; }
+  .top { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+  .eyebrow { font: 12px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+  nav.lang a { font: 13px var(--mono); color: var(--muted); text-decoration: none; padding: 4px 6px; border-radius: 6px; }
+  nav.lang a[aria-current="true"] { color: var(--ink); box-shadow: inset 0 0 0 1px var(--rule); }
+  h1 { font: 300 44px/1.1 var(--serif); margin: 18px 0 12px; letter-spacing: -.01em; }
+  .lede { font: 21px/1.5 var(--serif); margin: 0 0 8px; }
+  .date { color: var(--muted); font-size: 14px; margin: 0 0 32px; }
+  h2 { font: 400 24px/1.3 var(--serif); margin: 40px 0 10px; padding-top: 24px; border-top: 1px solid var(--rule); }
+  p, li { margin: 0 0 12px; }
+  ul { padding-left: 20px; margin: 0 0 12px; }
+  li::marker { color: var(--buoy); }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 16px; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 8px 10px 0; border-bottom: 1px solid var(--rule); }
+  th { font: 12px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 400; }
+  a { color: var(--ink); text-underline-offset: 3px; }
+  .mark { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--buoy); margin-right: 8px; vertical-align: 1px; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 14px; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <span class="eyebrow"><span class="mark"></span>Balık Vakti</span>
+    <nav class="lang" aria-label="Dil / Language">
+      <a href="#tr" data-lang="tr">TR</a><a href="#en" data-lang="en">EN</a>
+    </nav>
+  </div>
+
+  <article lang="tr" id="tr">
+    <h1>Destek</h1>
+    <p class="lede">Bir sorun mu var, ya da bir fikrin mi? Bize yaz: <a href="mailto:alchimate@icloud.com">alchimate@icloud.com</a></p>
+
+    <h2>Puan neye göre hesaplanıyor?</h2>
+    <p>Hava durumu, rüzgâr, hava basıncı, ayın durumu, gün doğumu ve gün batımı. Bunlar senin seçtiğin balık ve balık tuttuğun yer için tek bir puanda toplanır. Puanın altında neden öyle olduğu yazar.</p>
+
+    <h2>Puan neden değişti?</h2>
+    <p>Hava tahmini gün içinde yenilenir. Tahmin değişince puan ve en iyi saat de değişebilir.</p>
+
+    <h2>Aboneliğimi nasıl iptal ederim?</h2>
+    <p>iPhone'da Ayarlar → adın → Abonelikler → Balık Vakti. Uygulamada Ayarlar ekranından da açabilirsin.</p>
+
+    <h2>Telefonu değiştirdim, Premium'um nerede?</h2>
+    <p>Uygulamada Ayarlar → “Daha önce satın aldıysan geri yükle”. Aynı Apple hesabıyla giriş yapmış olman yeterli.</p>
+
+    <h2>Bildirim gelmiyor</h2>
+    <p>Uygulamada Ayarlar → Haber ver bölümünde hatırlatmaların açık olduğuna, iPhone Ayarlar → Bildirimler → Balık Vakti'de izin verildiğine bak.</p>
+
+    <h2>Av kayıtlarım nerede saklanıyor?</h2>
+    <p>Yalnızca telefonunda. Ayrıntılar için <a href="../privacy/">gizlilik sayfası</a>.</p>
+  </article>
+
+  <article lang="en" id="en" hidden>
+    <h1>Support</h1>
+    <p class="lede">A problem, or an idea? Write to us: <a href="mailto:alchimate@icloud.com">alchimate@icloud.com</a></p>
+
+    <h2>How is the score worked out?</h2>
+    <p>From the weather, wind, air pressure, the moon, and sunrise and sunset. These are turned into one score for your fish and your spot. Under the score you'll see why it is what it is.</p>
+
+    <h2>Why did the score change?</h2>
+    <p>The weather forecast is updated during the day. When it changes, the score and the best time can change too.</p>
+
+    <h2>How do I cancel my subscription?</h2>
+    <p>On your iPhone: Settings → your name → Subscriptions → Balık Vakti. You can also open it from the app's Settings screen.</p>
+
+    <h2>I changed phones. Where is my Premium?</h2>
+    <p>In the app: Settings → restore your earlier purchase. Use the same Apple Account.</p>
+
+    <h2>Reminders don't arrive</h2>
+    <p>Check that reminders are on in the app's Settings, and that notifications are allowed in iPhone Settings → Notifications → Balık Vakti.</p>
+
+    <h2>Where is my catch log stored?</h2>
+    <p>Only on your phone. See the <a href="../privacy/">privacy page</a>.</p>
+  </article>
+
+  <footer>Balık Vakti · <a href="../privacy/">Gizlilik / Privacy</a></footer>
+</main>
+<script>
+  // Turkish for Turkish browsers, English otherwise; #tr / #en overrides.
+  (function () {
+    var pick = function (lang) {
+      document.querySelectorAll('article').forEach(function (a) { a.hidden = a.id !== lang; });
+      document.querySelectorAll('nav.lang a').forEach(function (a) { a.setAttribute('aria-current', a.dataset.lang === lang); });
+      document.documentElement.lang = lang;
+    };
+    var fromHash = location.hash.replace('#', '');
+    var nav = (navigator.language || 'en').toLowerCase().indexOf('tr') === 0 ? 'tr' : 'en';
+    pick(fromHash === 'tr' || fromHash === 'en' ? fromHash : nav);
+    window.addEventListener('hashchange', function () {
+      var h = location.hash.replace('#', ''); if (h === 'tr' || h === 'en') pick(h);
+    });
+  })();
+</script>
+</body>
+</html>
